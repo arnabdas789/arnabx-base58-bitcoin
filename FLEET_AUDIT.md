@@ -1,7 +1,7 @@
-# arnabx-base58-bitcoin — Deep AST & Security Audit (Pass #1)
+# arnabx-base58-bitcoin — Deep AST & Security Audit (Pass #2)
 
-- **Last Verified:** `2027-01-02 14:00:49 IST`
-- **Total Files:** `10` | **Total Lines:** `79`
+- **Last Verified:** `2027-01-02 14:03:11 IST`
+- **Total Files:** `12` | **Total Lines:** `97`
 - **Python AST Functions/Classes:** `0` | **JS Functions:** `0`
 - **Security Sink Warnings:** `0`
-- **Merkle Seal:** `3C65EE78DA899174`
+- **Merkle Seal:** `F8D392986950905A`
